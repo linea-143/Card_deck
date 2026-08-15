@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rotatable Glass Cards - Black Gold Edition</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container" id="cardContainer">
+    <div class="card card-red" style="--rot-angle: -28deg;">
+      <div class="card-header">01 / RED</div>
+      <div class="card-icon">♦</div>
+      <div class="card-content">
+        <h3>Energy</h3>
+        <p>A transparent red glass card with a glowing futuristic effect.</p>
+      </div>
+    </div>
+
+    <div class="card card-yellow" style="--rot-angle: -10deg;">
+      <div class="card-header">02 / YELLOW</div>
+      <div class="card-icon">✦</div>
+      <div class="card-content">
+        <h3>Creative</h3>
+        <p>Bright transparent yellow glass with a soft luminous glow.</p>
+      </div>
+    </div>
+
+    <div class="card card-green" style="--rot-angle: 10deg;">
+      <div class="card-header">03 / GREEN</div>
+      <div class="card-icon">♣</div>
+      <div class="card-content">
+        <h3>Nature</h3>
+        <p>Fresh green transparent plate with premium glass-like surface.</p>
+      </div>
+    </div>
+
+    <div class="card card-blue" style="--rot-angle: 28deg;">
+      <div class="card-header">04 / BLUE</div>
+      <div class="card-icon">♠</div>
+      <div class="card-content">
+        <h3>Future</h3>
+        <p>Deep blue transparent glass with smooth reflection.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
